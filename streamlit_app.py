@@ -1,4 +1,4 @@
-%%writefile DistanceCost.py
+
 import streamlit as st
 
 # 1. กำหนดค่าคงที่ (ใน Streamlit เราจะใช้ Widgets รับค่าแทน)
